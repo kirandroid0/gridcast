@@ -1,0 +1,40 @@
+{
+  "best": {
+    "u1": 128,
+    "u2": 64,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "batch": 64,
+    "lookback": 24,
+    "stage": "architecture",
+    "epochs_run": 11,
+    "best_epoch": 5,
+    "val_mae_mw_mean": 129.46290588378906,
+    "val_mae_mw_h1": 50.52442932128906,
+    "val_mae_mw_h6": 114.9281234741211,
+    "val_mae_mw_h24": 137.7484893798828,
+    "n_train": 11548,
+    "n_val": 2603,
+    "seconds": 55.0
+  },
+  "features": [
+    "load_mw",
+    "temp_c",
+    "rh_pct",
+    "precip_mm",
+    "wind_kmh",
+    "radiation_wm2",
+    "cloud_pct",
+    "cdh",
+    "hdh",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "doy_sin",
+    "doy_cos",
+    "is_weekend",
+    "is_holiday"
+  ],
+  "horizon_steps": 24
+}

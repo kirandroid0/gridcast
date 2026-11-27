@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+web/frontend/node_modules/
+web/frontend/.next/
+web/frontend/next-env.d.ts.bak
+web/frontend/tsconfig.tsbuildinfo
+.DS_Store
+.vercel

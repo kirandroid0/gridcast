@@ -1,0 +1,19 @@
+{
+  "raw_rows": 203938,
+  "unparseable_rows": 0,
+  "duplicate_timestamps": 0,
+  "expected_5min_slots": 210240,
+  "missing_5min_slots": 6302,
+  "outliers_zero_or_negative": 0,
+  "outliers_spike": 0,
+  "outliers_frozen": 2412,
+  "hours_total": 17520,
+  "hours_missing_before_fill": 641,
+  "hours_interpolated_short_gap": 80,
+  "hours_filled_weekly_seasonal": 554,
+  "hours_unfillable_dropped": 7,
+  "weather_hours_missing": 0,
+  "final_hourly_rows": 17513,
+  "start": "2024-11-01 00:00:00",
+  "end": "2026-10-31 23:00:00"
+}

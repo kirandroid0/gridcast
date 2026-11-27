@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body { @apply bg-ink-950 text-slate-200 antialiased; }
+h1, h2, h3 { @apply text-white tracking-tight; }
+.card { @apply rounded-xl border border-ink-600/70 bg-ink-900/80 p-5; }
+.label { @apply text-xs font-medium uppercase tracking-wider text-slate-400; }
+.prose-body p { @apply leading-relaxed text-slate-300 mb-3; }
+ul.prose-body strong { @apply text-white font-semibold; }
+.prose-body ul, ul.prose-body { @apply list-disc pl-5 space-y-1.5 text-slate-300 mb-3; }
+.prose-body strong { @apply text-white font-semibold; }
+.prose-body code { @apply font-mono text-volt-300 text-[0.9em]; }
+a.link { @apply text-volt-300 underline decoration-volt-500/40 underline-offset-2 hover:decoration-volt-300; }
+.recharts-cartesian-axis-tick-value { fill: #94a3b8; font-size: 11px; }
+.recharts-legend-item-text { color: #cbd5e1 !important; font-size: 12px; }
